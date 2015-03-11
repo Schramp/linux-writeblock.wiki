@@ -37,3 +37,5 @@ The rest of the code in the patch is glue to make the prevent_write option confi
 The easiest way to test is just to boot the kernel and stay in the ram-disk phase, then no write support is needed at all. However it is not too difficult to make a bootable live CD like an Ubuntu install disk. However please note that for building an ubuntu kernel one needs to integrate aufs as well (bumped my head there).
 
 If you do not want to take that effort now, feel free to download (bittorrent) my build of an ubuntu 14.04 AMD live CD with this kernel and experiment. 
+
+[Bittorrent download of patched ubuntu 14.04 AMD](http://schramp.com/rolinux.torrent)
