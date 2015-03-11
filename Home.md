@@ -39,3 +39,10 @@ The easiest way to test is just to boot the kernel and stay in the ram-disk phas
 If you do not want to take that effort now, feel free to download (bittorrent) my build of an ubuntu 14.04 AMD live CD with this kernel and experiment. 
 
 [Bittorrent download of patched ubuntu 14.04 AMD](http://schramp.com/rolinux.torrent)
+
+* So boot the live CD on system with filled disks (preferably not crucial as during testing you may explicitly want to write).
+* Find the partitions (e.g. cat /proc/partitions)
+* Try to mount a filesystem read write, this should succeed.
+* Try to modify a file, this should (seem to) work.
+* Call "sync"
+* Observe dmesg for warnings
